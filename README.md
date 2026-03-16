@@ -61,12 +61,17 @@ Proper user education and strong authentication controls significantly reduce th
 
 ---
 
-## Project Report
-The complete lab report and step-by-step setup documentation can be found here:
-Phishing Simulation Lab Report
-(Replace with your GitHub PDF links once uploaded.)
-________________________________________
-Author
-Olanipekun Babatunde
+## **Project Report**
+
+The complete report can be found here:
+
+[Phishing Simulation Lab Report](#)   
+
+
+---
+
+
+## Author
+**Olanipekun Babatunde**  
 Cybersecurity Analyst
 
