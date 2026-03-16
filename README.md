@@ -65,7 +65,7 @@ Proper user education and strong authentication controls significantly reduce th
 
 The complete report can be found here:
 
-[Phishing Simulation Lab Report](#)   
+[Phishing Simulation Lab Report](https://github.com/ola-space/Lab-based-phishing-campaign-and-metrics/blob/main/Phishing_Simulation_Report.pdf)   
 
 
 ---
